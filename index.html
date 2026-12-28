@@ -35,7 +35,7 @@
   "@context": "https://schema.org",
   "@type": "BarberShop",
   "name": "Babylon Barbers",
-  "image": "https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png",
+  "image": "https://babylonbarbers.com/images/self-hosted/babylon-logo-2623dee2c978.png",
   "url": "https://babylonbarbers.com",
   "telephone": "+1-856-295-2244",
   "address": {
@@ -135,15 +135,7 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://img1.wsimg.com">
-<link rel="preconnect" href="https://s.yimg.com">
-<link rel="dns-prefetch" href="https://img1.wsimg.com">
-<link rel="dns-prefetch" href="https://s.yimg.com">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
-<link rel="preconnect" href="https://img1.wsimg.com">
-<link rel="preconnect" href="https://s.yimg.com">
-<link rel="dns-prefetch" href="https://img1.wsimg.com">
-<link rel="dns-prefetch" href="https://s.yimg.com">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="preload" href="images/hero-bg-v2.mp4" as="video" type="video/mp4">
@@ -469,6 +461,17 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
 @media(max-width:768px){.mobile-book{display:flex;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:900;align-items:center;justify-content:center;gap:8px;padding:16px;border-radius:14px;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#0d0e24;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.45);transform:translateY(140%);opacity:0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .45s}.mobile-book.show{transform:none;opacity:1}footer{padding-bottom:110px!important}}
 @media(max-width:768px){.app-features{align-items:stretch;max-width:340px;margin-left:auto;margin-right:auto}.app-feature{text-align:left;font-size:15px;line-height:1.45}.app-download-btns{flex-direction:column;align-items:center}.app-dl-btn{width:100%;max-width:280px;justify-content:center}.app-rating{justify-content:center;flex-wrap:wrap}}
 @media(max-width:768px){.sound-toggle{top:calc(env(safe-area-inset-top,0px) + 118px);transform:none}}
+
+/* Service navigation: keep booking visible without crowding the menu. */
+.nav-links{gap:clamp(12px,1.3vw,22px)}
+.nav-links a{letter-spacing:1.1px;white-space:nowrap}
+.mobile-menu{overflow-y:auto;padding:78px 20px 28px;gap:16px;justify-content:safe center}
+.mobile-menu a{font-size:14px;letter-spacing:2px}
+.mobile-menu .nav-cta{margin-top:4px}
+.service-guide-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+.service-guide-links .btn-secondary{padding:13px 20px;font-size:12px;text-align:center}
+@media(max-width:1200px){.nav-links{display:none}.hamburger{display:flex}.mobile-menu{display:flex}}
+@media(max-height:580px){.mobile-menu{justify-content:flex-start}}
 </style>
 </head>
 <body>
@@ -476,7 +479,7 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
 <!-- SPLASH SCREEN -->
 <div class="splash" id="splash">
   <div class="splash-glow"></div>
-  <img class="splash-logo" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers">
+  <img class="splash-logo" src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers">
   <p class="splash-text">Cherry Hill, NJ</p>
   <div class="splash-info">
     <span>484 E Evesham Rd, Suite 6</span><br>
@@ -489,15 +492,15 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
 <div class="ambient-glow"></div>
 
 <nav id="navbar">
-  <a href="#" class="nav-logo"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers"></a>
-  <div class="nav-links"><a href="#about">About</a><a href="#services">Services</a><a href="skin-fades.html">Fades</a><a href="#team">Team</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="https://babylonbookings.com/app" class="nav-cta">Book Now</a></div>
+  <a href="#" class="nav-logo"><img loading="lazy" src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers"></a>
+  <div class="nav-links"><a href="#about">About</a><a href="#services">Services</a><a href="skin-fades.html">Fades</a><a href="mens-haircuts.html">Men’s Cuts</a><a href="kids-haircuts.html">Kids Cuts</a><a href="beard-grooming.html">Beards</a><a href="#team">Team</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a><a href="https://babylonbookings.com/app" class="nav-cta">Book Now</a></div>
   <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
   <a href="#about" class="mobile-nav-link">About</a>
   <a href="#services" class="mobile-nav-link">Services</a>
-  <a href="skin-fades.html" class="mobile-nav-link">Fades</a>
+  <a href="skin-fades.html" class="mobile-nav-link">Fades</a><a href="mens-haircuts.html" class="mobile-nav-link">Men’s Cuts</a><a href="kids-haircuts.html" class="mobile-nav-link">Kids Cuts</a><a href="beard-grooming.html" class="mobile-nav-link">Beards</a>
   <a href="#team" class="mobile-nav-link">Team</a>
   <a href="#gallery" class="mobile-nav-link">Gallery</a>
   <a href="#reviews" class="mobile-nav-link">Reviews</a>
@@ -517,7 +520,7 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
   </button>
   <div class="hero-bg"></div>
   <div class="hero-content">
-    <div class="hero-logo"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers"></div>
+    <div class="hero-logo"><img loading="lazy" src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers"></div>
     <h1 class="hero-title"><span class="hero-tag" style="display:block;line-height:1.4">Cherry Hill Barbershop</span>Where Craft<br>Meets <em>Culture</em></h1>
     <p class="hero-sub">Premium fades, precision grooming, and an atmosphere built for kings. Walk in a client — leave as family.</p>
     <div class="hero-actions"><a href="https://babylonbookings.com/app" class="btn-primary">Book Your Cut →</a><a href="#services" class="btn-secondary">View Services</a></div>
@@ -553,15 +556,15 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
 <!-- SERVICES -->
 <section class="section services-section" id="services"><div class="section-inner">
   <div class="services-header reveal"><p class="about-tag" style="text-align:center">Our Services</p><h2 class="about-title" style="text-align:center">Premium Grooming,<br>Every Detail.</h2></div>
-  <div class="reveal" style="text-align:center;margin:-24px 0 44px"><a href="skin-fades.html" class="btn-secondary">Skin &amp; Taper Fades Guide &rarr;</a></div>
+  <div class="reveal service-guide-links" aria-label="Explore our service guides" style="margin:-24px 0 44px"><a href="skin-fades.html" class="btn-secondary">Skin &amp; Taper Fades Guide &rarr;</a><a href="mens-haircuts.html" class="btn-secondary">Men’s Haircuts &rarr;</a><a href="kids-haircuts.html" class="btn-secondary">Kids Cuts &amp; Fades &rarr;</a><a href="beard-grooming.html" class="btn-secondary">Beards &amp; Hot Towels &rarr;</a></div>
   <div class="services-grid">
-    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal"><div class="service-card-img"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/cr=t:20.21%25,l:14.93%25,w:80.65%25,h:45.48%25/rs=w:600,h:400,cg:true,m" alt="Premium Haircut"></div><div class="service-card-body"><h3>Premium Haircut</h3><p>Your choice on top, tightly faded to the neckline. Straight blade lines, finished with a wash and style.</p><div class="service-price-row"><div class="service-price-tag">$55</div><span class="service-book-link">Book Now →</span></div></div></a>
-    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.05s"><div class="service-card-img"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/cr=t:30.78%25,l:0%25,w:100%25,h:51.84%25/rs=w:600,h:400,cg:true" alt="Standard Haircut"></div><div class="service-card-body"><h3>Standard Haircut</h3><p>Clean cut sides without fading. Scissors on top, finished with a hair wash and styled to perfection.</p><div class="service-price-row"><div class="service-price-tag">$50</div><span class="service-book-link">Book Now →</span></div></div></a>
-    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.1s"><div class="service-card-img"><img loading="lazy" src="https://img1.wsimg.com/isteam/stock/1865/:/cr=t:0%25,l:5.67%25,w:88.67%25,h:100%25/rs=w:600,h:400,cg:true" alt="Wet Shave"></div><div class="service-card-body"><h3>Wet Shave</h3><p>A classic clean shave with two hot towels, finished with a cool towel for a refreshing experience.</p><div class="service-price-row"><div class="service-price-tag">$50</div><span class="service-book-link">Book Now →</span></div></div></a>
-    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.15s"><div class="service-card-img"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Longer%20Beard%20Shaping.jpeg/:/cr=t:0%25,l:5.69%25,w:88.61%25,h:100%25/rs=w:600,h:400,cg:true" alt="Beard"></div><div class="service-card-body"><h3>Beard Clean Up</h3><p>Taming and reshaping for longer or shorter beards. Hot towel and razor outline edging included.</p><div class="service-price-row"><div class="service-price-tag">$20 <span>– $30</span></div><span class="service-book-link">Book Now →</span></div></div></a>
+    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal"><div class="service-card-img"><img loading="lazy" src="images/self-hosted/premium-haircut-1f47b2f3c117.jpg" alt="Premium Haircut"></div><div class="service-card-body"><h3>Premium Haircut</h3><p>Your choice on top, tightly faded to the neckline. Straight blade lines, finished with a wash and style.</p><div class="service-price-row"><div class="service-price-tag">$55</div><span class="service-book-link">Book Now →</span></div></div></a>
+    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.05s"><div class="service-card-img"><img loading="lazy" src="images/self-hosted/standard-haircut-69636d82f2bf.jpg" alt="Standard Haircut"></div><div class="service-card-body"><h3>Standard Haircut</h3><p>Clean cut sides without fading. Scissors on top, finished with a hair wash and styled to perfection.</p><div class="service-price-row"><div class="service-price-tag">$50</div><span class="service-book-link">Book Now →</span></div></div></a>
+    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.1s"><div class="service-card-img"><img loading="lazy" src="images/self-hosted/wet-shave-75251effbf15.jpg" alt="Wet Shave"></div><div class="service-card-body"><h3>Wet Shave</h3><p>A classic clean shave with two hot towels, finished with a cool towel for a refreshing experience.</p><div class="service-price-row"><div class="service-price-tag">$50</div><span class="service-book-link">Book Now →</span></div></div></a>
+    <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.15s"><div class="service-card-img"><img loading="lazy" src="images/self-hosted/beard-grooming-115b4b9bb9b4.jpg" alt="Beard"></div><div class="service-card-body"><h3>Beard Clean Up</h3><p>Taming and reshaping for longer or shorter beards. Hot towel and razor outline edging included.</p><div class="service-price-row"><div class="service-price-tag">$20 <span>– $30</span></div><span class="service-book-link">Book Now →</span></div></div></a>
     <a href="https://babylonbookings.com/app" target="_blank" rel="noopener noreferrer" class="service-card reveal" style="transition-delay:.2s"><div class="service-card-img" style="height:240px"><img loading="lazy" src="images/kids-fade.jpg" alt="Kids Cut & Fade" style="width:100%;height:100%;object-fit:cover;object-position:center 35%"></div><div class="service-card-body"><h3>Kids Cut & Fade</h3><p>Patient, welcoming cuts for the young kings. Standard or faded — both finished with a wash and style.</p><div class="service-price-row"><div class="service-price-tag">$35 <span>– $45</span></div><span class="service-book-link">Book Now →</span></div></div></a>
   </div>
-  <div class="reveal" style="text-align:center;margin-top:44px"><a href="skin-fades.html" class="btn-secondary">Skin &amp; Taper Fades Guide &rarr;</a></div>
+  <div class="reveal service-guide-links" aria-label="More about our services" style="margin-top:44px"><a href="skin-fades.html" class="btn-secondary">Fades &rarr;</a><a href="mens-haircuts.html" class="btn-secondary">Men’s Cuts &rarr;</a><a href="kids-haircuts.html" class="btn-secondary">Kids Cuts &rarr;</a><a href="beard-grooming.html" class="btn-secondary">Beards &rarr;</a></div>
 </div></section>
 
 <!-- PHOTO GALLERY CAROUSEL -->
@@ -570,92 +573,92 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
   <!-- ROW 1: Google Business Photos - Haircuts & Shop -->
   <div class="photo-strip scroll-left">
     <!-- set 1 of 3 -->
-    <img loading="lazy" src="https://s.yimg.com/bj/754f/754f9acf90b6e74efe3811b7b893e74e.jpg" alt="Babylon Barbers" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/2952/2952c1059cd2484d00a14b9a2027d9b5.jpg" alt="Fresh Fade" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c198/c198c9cb62e61f59118dd700e596c244.jpg" alt="Precision Cut" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/a478/a47854b2c587eea783c460bd039de909.jpg" alt="Client Style" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/1ca2/1ca27975f74ce15c4e7a8e3b99a17d09.jpg" alt="Barbershop Interior" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7b35/7b3580a0ee3145409d70ed6e6660c91c.jpg" alt="Clean Fade" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/914e/914eb9b9db990254c0c28d845c131728.jpg" alt="Barber at Work" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/e0c9/e0c9fd0e7fb21e5156fbb5539e1ed502.jpg" alt="Haircut Result" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-37951574fe61.jpg" alt="Babylon Barbers" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-78f9574c10f4.jpg" alt="Fresh Fade" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-871a585665f9.jpg" alt="Precision Cut" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-0466ebd6f91d.jpg" alt="Client Style" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-771b002a562c.jpg" alt="Barbershop Interior" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-2dab4e25a5f6.jpg" alt="Clean Fade" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-6204eb907053.jpg" alt="Barber at Work" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-d0215609d2ea.jpg" alt="Haircut Result" style="width:340px">
     <!-- set 2 of 3 -->
-    <img loading="lazy" src="https://s.yimg.com/bj/754f/754f9acf90b6e74efe3811b7b893e74e.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/2952/2952c1059cd2484d00a14b9a2027d9b5.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c198/c198c9cb62e61f59118dd700e596c244.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/a478/a47854b2c587eea783c460bd039de909.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/1ca2/1ca27975f74ce15c4e7a8e3b99a17d09.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7b35/7b3580a0ee3145409d70ed6e6660c91c.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/914e/914eb9b9db990254c0c28d845c131728.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/e0c9/e0c9fd0e7fb21e5156fbb5539e1ed502.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-37951574fe61.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-78f9574c10f4.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-871a585665f9.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-0466ebd6f91d.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-771b002a562c.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-2dab4e25a5f6.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-6204eb907053.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-d0215609d2ea.jpg" alt="" aria-hidden="true" style="width:340px">
     <!-- set 3 of 3 -->
-    <img loading="lazy" src="https://s.yimg.com/bj/754f/754f9acf90b6e74efe3811b7b893e74e.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/2952/2952c1059cd2484d00a14b9a2027d9b5.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c198/c198c9cb62e61f59118dd700e596c244.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/a478/a47854b2c587eea783c460bd039de909.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/1ca2/1ca27975f74ce15c4e7a8e3b99a17d09.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7b35/7b3580a0ee3145409d70ed6e6660c91c.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/914e/914eb9b9db990254c0c28d845c131728.jpg" alt="" aria-hidden="true" style="width:340px">
-    <img loading="lazy" src="https://s.yimg.com/bj/e0c9/e0c9fd0e7fb21e5156fbb5539e1ed502.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-37951574fe61.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-78f9574c10f4.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-871a585665f9.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-0466ebd6f91d.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-771b002a562c.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-2dab4e25a5f6.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-6204eb907053.jpg" alt="" aria-hidden="true" style="width:340px">
+    <img loading="lazy" src="images/self-hosted/gallery-d0215609d2ea.jpg" alt="" aria-hidden="true" style="width:340px">
   </div>
   <!-- ROW 2: More Google Business + Service Photos -->
   <div class="photo-strip scroll-right" style="margin-top:12px">
     <!-- set 1 of 3 -->
     <img loading="lazy" src="images/gallery-taper-design.jpg" alt="Blonde taper fade with hair design" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-taper.jpg" alt="Textured crop with low taper fade" style="width:200px">
-    <img loading="lazy" src="https://s.yimg.com/bj/81ab/81abd340d574a3c50d4ed135f21f1ffc.jpg" alt="Shop Atmosphere" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/8696/8696fc4a70046bb666e65a764fd21d5a.jpg" alt="Grooming Service" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fbe4/fbe48a05036852cd1e8a9ee3f7a02cc8.jpg" alt="Beard Trim" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7419/74197b231ca15adb94be7c74106dc505.jpg" alt="Styling" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c253/c25367351a0fd8af24870b043e300eb6.jpg" alt="Fresh Style" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fcc9/fcc99319cc645ad7992de65687562901.jpg" alt="Final Look" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-6314651430f2.jpg" alt="Shop Atmosphere" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-43b0ea7c12df.jpg" alt="Grooming Service" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-77005da2022c.jpg" alt="Beard Trim" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-aa1a6f286ca4.jpg" alt="Styling" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-9b60c88e7bf2.jpg" alt="Fresh Style" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-427d04142d00.jpg" alt="Final Look" style="width:300px">
     <!-- set 2 of 3 -->
     <img loading="lazy" src="images/gallery-taper-design.jpg" alt="" aria-hidden="true" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-taper.jpg" alt="" aria-hidden="true" style="width:200px">
-    <img loading="lazy" src="https://s.yimg.com/bj/81ab/81abd340d574a3c50d4ed135f21f1ffc.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/8696/8696fc4a70046bb666e65a764fd21d5a.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fbe4/fbe48a05036852cd1e8a9ee3f7a02cc8.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7419/74197b231ca15adb94be7c74106dc505.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c253/c25367351a0fd8af24870b043e300eb6.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fcc9/fcc99319cc645ad7992de65687562901.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-6314651430f2.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-43b0ea7c12df.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-77005da2022c.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-aa1a6f286ca4.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-9b60c88e7bf2.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-427d04142d00.jpg" alt="" aria-hidden="true" style="width:300px">
     <!-- set 3 of 3 -->
     <img loading="lazy" src="images/gallery-taper-design.jpg" alt="" aria-hidden="true" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-taper.jpg" alt="" aria-hidden="true" style="width:200px">
-    <img loading="lazy" src="https://s.yimg.com/bj/81ab/81abd340d574a3c50d4ed135f21f1ffc.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/8696/8696fc4a70046bb666e65a764fd21d5a.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fbe4/fbe48a05036852cd1e8a9ee3f7a02cc8.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/7419/74197b231ca15adb94be7c74106dc505.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/c253/c25367351a0fd8af24870b043e300eb6.jpg" alt="" aria-hidden="true" style="width:300px">
-    <img loading="lazy" src="https://s.yimg.com/bj/fcc9/fcc99319cc645ad7992de65687562901.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-6314651430f2.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-43b0ea7c12df.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-77005da2022c.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-aa1a6f286ca4.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-9b60c88e7bf2.jpg" alt="" aria-hidden="true" style="width:300px">
+    <img loading="lazy" src="images/self-hosted/gallery-427d04142d00.jpg" alt="" aria-hidden="true" style="width:300px">
   </div>
   <!-- ROW 3: Service-specific photos from original site -->
   <div class="photo-strip scroll-left" style="margin-top:12px">
     <!-- set 1 of 3 -->
     <img loading="lazy" src="images/gallery-slick-back-fade.jpg" alt="Slicked-back haircut with skin fade" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-low-taper.jpg" alt="Textured crop with low taper" style="width:200px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/rs=w:900,h:520,cg:true,m" alt="Premium Fade Close-Up" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/rs=w:900,h:520,cg:true" alt="Standard Cut" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Longer%20Beard%20Shaping.jpeg/:/rs=w:900,h:520,cg:true" alt="Beard Shaping" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-1b582603af11.jpg" alt="Premium Fade Close-Up" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-10ec7e76f62a.jpg" alt="Standard Cut" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/beard-grooming-461d17e03c0e.jpg" alt="Beard Shaping" style="width:380px">
     <img loading="lazy" src="images/team-mo.jpg" alt="Mo Working" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/cr=t:10%25,l:10%25,w:80%25,h:70%25/rs=w:900,h:520,cg:true,m" alt="Fade Detail" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/cr=t:20%25,l:0%25,w:100%25,h:60%25/rs=w:900,h:520,cg:true" alt="Cut Detail" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-b72f92cee572.jpg" alt="Fade Detail" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-251dafd038c7.jpg" alt="Cut Detail" style="width:380px">
     <!-- set 2 of 3 -->
     <img loading="lazy" src="images/gallery-slick-back-fade.jpg" alt="" aria-hidden="true" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-low-taper.jpg" alt="" aria-hidden="true" style="width:200px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/rs=w:900,h:520,cg:true,m" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Longer%20Beard%20Shaping.jpeg/:/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-1b582603af11.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-10ec7e76f62a.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/beard-grooming-461d17e03c0e.jpg" alt="" aria-hidden="true" style="width:380px">
     <img loading="lazy" src="images/team-mo.jpg" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/cr=t:10%25,l:10%25,w:80%25,h:70%25/rs=w:900,h:520,cg:true,m" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/cr=t:20%25,l:0%25,w:100%25,h:60%25/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-b72f92cee572.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-251dafd038c7.jpg" alt="" aria-hidden="true" style="width:380px">
     <!-- set 3 of 3 -->
     <img loading="lazy" src="images/gallery-slick-back-fade.jpg" alt="" aria-hidden="true" style="width:200px">
     <img loading="lazy" src="images/gallery-textured-low-taper.jpg" alt="" aria-hidden="true" style="width:200px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/rs=w:900,h:520,cg:true,m" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Longer%20Beard%20Shaping.jpeg/:/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-1b582603af11.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-10ec7e76f62a.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/beard-grooming-461d17e03c0e.jpg" alt="" aria-hidden="true" style="width:380px">
     <img loading="lazy" src="images/team-mo.jpg" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/ACA907D4-01DC-4564-8B1B-548F2E390D5A.jpeg/:/cr=t:10%25,l:10%25,w:80%25,h:70%25/rs=w:900,h:520,cg:true,m" alt="" aria-hidden="true" style="width:380px">
-    <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/080304E8-5955-46A9-8B03-7706A9B1A6C1.jpeg/:/cr=t:20%25,l:0%25,w:100%25,h:60%25/rs=w:900,h:520,cg:true" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/premium-haircut-b72f92cee572.jpg" alt="" aria-hidden="true" style="width:380px">
+    <img loading="lazy" src="images/self-hosted/standard-haircut-251dafd038c7.jpg" alt="" aria-hidden="true" style="width:380px">
   </div>
 </section>
 
@@ -738,7 +741,7 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
         <div class="phone-book-screen" id="phoneBookScreen">
           <div class="phone-glow"></div>
           <div class="phone-screen-logo">
-            <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers" style="width:48px;height:auto;filter:drop-shadow(0 4px 12px rgba(212,168,75,.4))">
+            <img loading="lazy" src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers" style="width:48px;height:auto;filter:drop-shadow(0 4px 12px rgba(212,168,75,.4))">
           </div>
           <h4>Babylon<br>Bookings</h4>
           <p class="phone-subtitle">Cherry Hill, NJ</p>
@@ -794,14 +797,14 @@ footer{padding:60px 48px 40px;text-align:center;border-top:2px solid rgba(212,16
 </div></div></section>
 
 <footer>
-  <div class="footer-logo"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers"></div>
+  <div class="footer-logo"><img loading="lazy" src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers"></div>
   <div class="footer-social">
     <a href="https://www.instagram.com/babylon_barbers/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
     <a href="https://www.facebook.com/BabylonBarbersCherryHill/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
     <a href="https://www.yelp.com/biz/babylon-barber-cherry-hill-2" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="Yelp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.16 12.594l-4.995 1.433c-.96.276-1.74-.8-1.176-1.63l2.905-4.308a1.072 1.072 0 011.596-.206l2.039 1.832c.634.57.48 1.548-.096 2.187-.146.163-.17.532-.273.692zM13.254 14.58l4.528 2.578c.87.496.556 1.748-.247 2.14l-2.47 1.21c-.726.355-1.525-.18-1.574-.975l-.318-4.828c-.06-.903.95-1.533 1.705-1.017l.376-.108zm-1.762-1.1l-2.39 4.466c-.46.858-1.81.564-1.886-.41L6.55 11.86c-.055-.7.482-1.284 1.18-1.34.177-.015.535.096.696.17l3.066 1.57c.82.42.82 1.584 0 1.22zm-.824-3.44L7.32 7.134c-.654-.587-.182-1.66.66-1.818l2.562-.482c.764-.144 1.39.537 1.256 1.296l-.738 4.174c-.16.9-1.233 1.1-1.68.372l-.112-.16zM11.2 2.018l1.072 5.07c.206.972-.848 1.688-1.68 1.142L5.934 5.162c-.738-.484-.562-1.616.294-1.908l2.758-.94c.688-.235.965-.372 1.302-.42.21-.03.624.04.912.124z"/></svg></a>
     <a href="https://www.tiktok.com/@babylon_barbers" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.37a8.16 8.16 0 004.76 1.53v-3.5a4.82 4.82 0 01-1-.71z"/></svg></a>
   </div>
-  <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="skin-fades.html">Fades</a><a href="#gallery">Gallery</a><a href="#team">Team</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
+  <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="skin-fades.html">Fades</a><a href="mens-haircuts.html">Men’s Cuts</a><a href="kids-haircuts.html">Kids Cuts</a><a href="beard-grooming.html">Beards</a><a href="#gallery">Gallery</a><a href="#team">Team</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
   <p class="footer-copy" style="margin-bottom:10px"><a href="skin-fades.html" style="color:var(--gold);text-decoration:none">Skin Fades &amp; Low Taper Fades in Cherry Hill &rarr;</a></p>
   <p class="footer-copy" style="margin-bottom:10px">Babylon Barbers &mdash; the best barbershop in Cherry Hill, NJ for skin fades (low, mid &amp; high), taper fades, kids fades and beard grooming. 484 E Evesham Rd, Suite 6.</p>
   <p class="footer-copy">© 2026 Babylon Barbers Corporation. All Rights Reserved.</p>

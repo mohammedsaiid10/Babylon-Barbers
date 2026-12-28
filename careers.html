@@ -93,20 +93,31 @@ footer{padding:60px 48px 40px;text-align:center;border-top:1px solid var(--borde
 .social-circle{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--text-dim);transition:all .3s var(--ease)}.social-circle:hover{border-color:var(--gold);background:rgba(212,168,75,.08);color:var(--gold)}.social-circle svg{fill:currentColor}
 
 @media(max-width:768px){.nav-links{display:none}.hamburger{display:flex}.mobile-menu{display:flex}.page-hero{padding:140px 24px 60px}.section{padding:60px 24px}.careers-grid{grid-template-columns:1fr}footer{padding:40px 20px 32px}}
+
+/* Service navigation: keep booking visible without crowding the menu. */
+.nav-links{gap:clamp(12px,1.3vw,22px)}
+.nav-links a{letter-spacing:1.1px;white-space:nowrap}
+.mobile-menu{overflow-y:auto;padding:78px 20px 28px;gap:16px;justify-content:safe center}
+.mobile-menu a{font-size:14px;letter-spacing:2px}
+.mobile-menu .nav-cta{margin-top:4px}
+.service-guide-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+.service-guide-links .btn-secondary{padding:13px 20px;font-size:12px;text-align:center}
+@media(max-width:1200px){.nav-links{display:none}.hamburger{display:flex}.mobile-menu{display:flex}}
+@media(max-height:580px){.mobile-menu{justify-content:flex-start}}
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="index.html" class="nav-logo"><img src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers"></a>
-  <div class="nav-links"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a><a href="careers.html" class="active">Careers</a><a href="contact.html">Contact</a><a href="https://babylonbookings.com/app" class="nav-cta">Book Now</a></div>
+  <a href="index.html" class="nav-logo"><img src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers"></a>
+  <div class="nav-links"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a><a href="mens-haircuts.html">Men’s Cuts</a><a href="kids-haircuts.html">Kids Cuts</a><a href="beard-grooming.html">Beards</a><a href="careers.html" class="active">Careers</a><a href="contact.html">Contact</a><a href="https://babylonbookings.com/app" class="nav-cta">Book Now</a></div>
   <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
   <a href="index.html">Home</a>
-  <a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a>
+  <a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a><a href="mens-haircuts.html">Men’s Cuts</a><a href="kids-haircuts.html">Kids Cuts</a><a href="beard-grooming.html">Beards</a>
   <a href="careers.html">Careers</a>
   
   <a href="contact.html">Contact</a>
@@ -140,7 +151,6 @@ footer{padding:60px 48px 40px;text-align:center;border-top:1px solid var(--borde
       <p class="form-sub">Fill out the form below and attach your resume. We'll be in touch.</p>
       <form action="https://formsubmit.co/babylonbarberscherryhill@gmail.com" method="POST" enctype="multipart/form-data">
         <input type="hidden" name="_subject" value="New Career Application — Babylon Barbers">
-        <input type="hidden" name="_captcha" value="false">
         <input type="text" name="_honey" style="display:none">
         <input type="hidden" name="_next" value="https://babylonbarbers.com/careers.html">
         <div class="form-group"><label>Name</label><input type="text" name="name" required placeholder="Your full name"></div>
@@ -155,14 +165,14 @@ footer{padding:60px 48px 40px;text-align:center;border-top:1px solid var(--borde
 </div></section>
 
 <footer>
-  <div class="footer-logo"><img src="https://img1.wsimg.com/isteam/ip/c6a06a86-f6b2-455f-8252-2116415e3a65/Babylon-Barbers-Website-Logo.png/:/rs=h:200,cg:true,m/qt=q:95" alt="Babylon Barbers"></div>
+  <div class="footer-logo"><img src="images/self-hosted/babylon-logo-3289e9d64f5d.png" alt="Babylon Barbers"></div>
   <div class="footer-social">
     <a href="https://www.instagram.com/babylon_barbers/" target="_blank" rel="noopener noreferrer" class="social-circle"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
     <a href="https://www.facebook.com/BabylonBarbersCherryHill/" target="_blank" rel="noopener noreferrer" class="social-circle"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
     <a href="https://www.yelp.com/biz/babylon-barber-cherry-hill-2" target="_blank" rel="noopener noreferrer" class="social-circle"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.16 12.594l-4.995 1.433c-.96.276-1.74-.8-1.176-1.63l2.905-4.308a1.072 1.072 0 011.596-.206l2.039 1.832c.634.57.48 1.548-.096 2.187-.146.163-.17.532-.273.692zM13.254 14.58l4.528 2.578c.87.496.556 1.748-.247 2.14l-2.47 1.21c-.726.355-1.525-.18-1.574-.975l-.318-4.828c-.06-.903.95-1.533 1.705-1.017l.376-.108zm-1.762-1.1l-2.39 4.466c-.46.858-1.81.564-1.886-.41L6.55 11.86c-.055-.7.482-1.284 1.18-1.34.177-.015.535.096.696.17l3.066 1.57c.82.42.82 1.584 0 1.22zm-.824-3.44L7.32 7.134c-.654-.587-.182-1.66.66-1.818l2.562-.482c.764-.144 1.39.537 1.256 1.296l-.738 4.174c-.16.9-1.233 1.1-1.68.372l-.112-.16zM11.2 2.018l1.072 5.07c.206.972-.848 1.688-1.68 1.142L5.934 5.162c-.738-.484-.562-1.616.294-1.908l2.758-.94c.688-.235.965-.372 1.302-.42.21-.03.624.04.912.124z"/></svg></a>
     <a href="https://www.tiktok.com/@babylon_barbers" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V9.37a8.16 8.16 0 004.76 1.53v-3.5a4.82 4.82 0 01-1-.71z"/></svg></a>
   </div>
-  <div class="footer-links"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a><a href="index.html#gallery">Gallery</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
+  <div class="footer-links"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="skin-fades.html">Fades</a><a href="mens-haircuts.html">Men’s Cuts</a><a href="kids-haircuts.html">Kids Cuts</a><a href="beard-grooming.html">Beards</a><a href="index.html#gallery">Gallery</a><a href="careers.html">Careers</a><a href="contact.html">Contact</a></div>
   <p class="footer-copy">© 2026 Babylon Barbers Corporation. All Rights Reserved.</p>
 </footer>
 
